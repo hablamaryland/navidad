@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena en familia · 24 de diciembre</title>
+<meta name="claude:search" content="Invitación minimalista de Noche Buena en familia para el jueves 24 de diciembre a las 21:30. Abre con una portada de cielo pintado y una estampilla de paloma; sigue con el árbol y una tarjeta de Lucas 2:11 con accesos a Confirmar y Cómo llegar, la fecha sobre palomas, la mesa, un formulario para confirmar con avisos flotantes, el mapa y un cierre con Salmos 133:1 y un corderito. Suena música de fondo en loop. Papel de carta blanco con grano, serif fina en mayúsculas y caligrafía.">
+<meta property="og:title" content="Noche Buena en familia · Te esperamos">
+<meta property="og:description" content="Jueves 24 de diciembre · 21:30 h. Confirmá tu lugar.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://navidad.hablamaryland.com/">
+<meta property="og:image" content="https://navidad.hablamaryland.com/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Estampilla de una paloma sobre un cielo pintado: Celebremos juntos, jueves 24 de diciembre, 21:30 h">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Pinyon+Script&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7f4ee;--ink:#3b2a1f;--soft:#3b2a1f99;--wine:#611212;--rule:#3b2a1f33;
+  --serif:'Cormorant Garamond',Garamond,'Times New Roman',serif;--script:'Pinyon Script','Snell Roundhand',cursive;--sans:Jost,'Helvetica Neue',Arial,sans-serif;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .23 0 0 0 0 .16 0 0 0 0 .12 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--grain),repeating-linear-gradient(0deg,#0000 0 3px,#3b2a1f05 3px 4px),var(--bg);color:var(--ink);font:21px/1.6 var(--serif);overflow-x:clip}
+body.locked{overflow:hidden}
+img{display:block;max-width:100%}
+h1,h2,p{margin:0;font-weight:400}
+section{padding:clamp(60px,10vw,110px) max(6vw,20px);position:relative;text-align:center}
+.caps{font-family:var(--serif);font-weight:300;text-transform:uppercase;letter-spacing:.01em;line-height:1}
+.scr{font-family:var(--script);font-weight:400;color:var(--wine);line-height:1}
+.lbl{font:400 13px/1.5 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
+.paren::before{content:"( "}.paren::after{content:" )"}
+.under{display:inline-block;border-bottom:1px solid currentColor;padding:0 .2em .05em}
+.corners{display:flex;justify-content:space-between;gap:12px;max-width:1100px;width:100%;margin:0 auto}
+.line{display:flex;align-items:center;justify-content:center;gap:14px}
+.line i{flex:0 1 120px;height:1px;background:var(--ink);opacity:.45}
+.film{filter:sepia(.18) saturate(.85)}
+.ph{width:min(340px,72vw);margin:0 auto;box-shadow:0 0 0 1px #3b2a1f14}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Apertura: foto de fondo con la estampilla */
+#intro{position:fixed;inset:0;z-index:20;background:#d9cdbf;cursor:pointer;overflow:hidden;transition:opacity 1.2s,visibility 0s 1.2s}
+#intro>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+#intro{--w:min(calc(max(100vw,66.6vh) * .295),30vh)}
+#intro .txt{position:absolute;left:0;right:0;top:calc(50% + var(--w) * .656 + 22px);display:grid;justify-items:center;gap:14px;padding:0 20px;text-align:center;opacity:0;animation:fadein 1.2s 1.5s forwards}
+/* la paloma: misma posición y tamaño que en la foto (cover centrado) */
+.dove{position:absolute;left:50%;top:50%;width:var(--w);margin-left:calc(var(--w) * -.5);margin-top:calc(var(--w) * -.573);animation:flyin 1.8s cubic-bezier(.25,.6,.3,1) both,hover 4.5s 1.8s ease-in-out infinite;will-change:transform}
+.flap{animation:flap .3s ease-in-out 6 alternate;transform-origin:50% 60%}
+.dove img{width:100%;display:block}
+@keyframes flyin{
+0%{transform:translate(-70vw,38vh) rotate(-16deg) scale(.55);opacity:0}
+15%{opacity:1}
+40%{transform:translate(-38vw,10vh) rotate(-9deg) scale(.72)}
+65%{transform:translate(-12vw,-6vh) rotate(-3deg) scale(.88)}
+85%{transform:translate(2vw,2vh) rotate(2deg) scale(1)}
+100%{transform:none;opacity:1}}
+@keyframes flap{to{transform:scaleY(.88) skewX(-2deg)}}
+@keyframes hover{0%,100%{transform:none}50%{transform:translateY(-10px) rotate(-1.5deg)}}
+#intro .scr{font-size:clamp(40px,10vw,64px);color:var(--wine)}
+#intro .lbl{color:#3b2a1fb3}
+#intro .top{position:absolute;top:24px;left:max(6vw,20px);right:max(6vw,20px);width:auto;color:#3b2a1fb3}
+.tap{animation:breathe 1.8s 2.4s ease-in-out infinite alternate}
+.arrow{width:12px;height:12px;border-right:1px solid #3b2a1fb3;border-bottom:1px solid #3b2a1fb3;transform:rotate(45deg);margin-top:2px;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateY(0) rotate(45deg);opacity:.4}50%{transform:translateY(8px) rotate(45deg);opacity:1}}
+#intro{touch-action:none}
+@keyframes fadein{to{opacity:1}}@keyframes breathe{to{opacity:.35}}
+#intro.go{opacity:0;visibility:hidden}
+
+/* Hero (ref. A color story) */
+.quick{display:flex;gap:10px;justify-content:center;margin-top:clamp(28px,6vw,40px)}
+.quick a{font:400 12px var(--sans);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;padding:14px 20px;border-radius:999px;border:1px solid var(--rule);color:var(--ink)}
+.quick a.main{background:var(--wine);border-color:var(--wine);color:#f4efe6}
+.hero>.corners{padding-right:52px}
+.hero{padding-top:24px;padding-bottom:clamp(50px,8vw,80px)}
+.hero .mid{padding:clamp(34px,7vw,56px) 0 0}
+.hero h1{font-size:clamp(40px,9.5vw,84px)}
+.hero .paren{margin:18px 0 22px}
+.hero .ed{font-size:clamp(34px,7vw,50px);color:var(--ink)}
+.hero .ph{margin-top:clamp(26px,5vw,40px);width:min(260px,58vw);position:relative}
+.hero .luke{position:absolute;width:58%;left:50%;top:50%;transform:translate(-50%,-50%) rotate(3deg);box-shadow:0 14px 30px #0006,0 1px 3px #0004}
+.hero .luke img{aspect-ratio:735/919}
+.hero .ph img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.rev{opacity:0;transform:translateY(14px)}
+body.ready .rev{animation:in 1.3s cubic-bezier(.2,.7,.2,1) forwards}
+body.ready .d2{animation-delay:.3s}body.ready .d3{animation-delay:.6s}
+@keyframes in{to{opacity:1;transform:none}}
+
+/* Fecha sobre palomas (ref. ambient belonging) */
+.date{padding-top:clamp(110px,16vw,150px);padding-bottom:clamp(70px,11vw,110px);display:grid;place-items:center;color:#f4efe6;overflow:hidden}
+.date>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.date::before{content:"";position:absolute;inset:0;background:#0d0906a6;z-index:1}
+.date .in{position:relative;z-index:2;width:100%;max-width:1000px}
+.date .lbl{color:#f4efe6;text-shadow:0 1px 3px #0008}
+.date .big{position:relative;display:grid;justify-items:center;margin:0 0 clamp(26px,5vw,40px)}
+.date .big .scr{color:#f4efe6;font-size:clamp(52px,12vw,110px);position:absolute;left:50%;top:-32%;transform:translateX(-50%) rotate(-6deg);white-space:nowrap;opacity:.95}
+.date .big .caps{font-size:clamp(64px,16vw,150px);font-weight:300}
+.date .line i{background:#f4efe6}
+.date .when{font:300 clamp(30px,6.5vw,52px)/1.1 var(--serif);letter-spacing:.12em;text-transform:uppercase;gap:clamp(14px,3vw,26px)}
+.date .when i{flex-basis:clamp(40px,10vw,120px)}
+.date .hosts-in{margin-top:clamp(36px,7vw,56px)}
+.date .hosts-in .scr{color:#f4efe6;font-size:clamp(50px,12vw,84px)}
+.date .hosts-in p.t{font-style:italic;margin-top:8px;text-shadow:0 1px 3px #0008}
+
+/* Hosts */
+/* Gracias */
+.gracias .scr{font-size:clamp(70px,17vw,130px)}
+.gracias .t{font-style:italic;color:var(--soft);margin-top:10px}
+.gracias{padding-top:clamp(30px,6vw,60px)}
+.gracias blockquote{max-width:30ch;margin:clamp(26px,5vw,40px) auto;font-size:clamp(24px,4.5vw,32px);line-height:1.35}
+.gracias cite{display:block;margin-top:16px;font-style:normal}
+.gracias .lamb{width:118px;height:118px;margin:0 auto;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px var(--rule),0 0 0 6px var(--bg),0 0 0 7px var(--rule)}
+.gracias .lamb img{width:100%;height:100%;object-fit:cover;object-position:52% 45%}
+
+/* La mesa (ref. Majesty) */
+.mesa .wrap{max-width:900px;margin:auto}
+.mesa .corners{margin-bottom:22px}.mesa .corners .caps{font-size:clamp(22px,4vw,30px)}
+.mesa .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;text-align:left}
+.box{border:1px solid var(--rule);border-radius:26px;padding:clamp(22px,4vw,32px)}
+.box dl{margin:0}
+.box dt{font:400 clamp(22px,3.2vw,26px)/1.1 var(--serif);text-transform:uppercase;letter-spacing:.04em}
+.box dd{margin:2px 0 16px;color:var(--soft);line-height:1.4}
+.box dd:last-child{margin-bottom:0}
+.round{border-radius:30px;overflow:hidden}
+.round img{width:100%;height:100%;object-fit:cover;object-position:50% 55%;aspect-ratio:3/2}
+
+/* Confirmar */
+.form{padding-top:clamp(20px,4vw,40px)}
+.form h2{font-size:clamp(38px,8.5vw,72px)}
+.form h2+.scr{font-size:clamp(50px,11vw,88px);margin:-.12em 0 clamp(26px,5vw,40px)}
+.form .wrap{max-width:560px;margin:auto;text-align:left}
+.form .ok{text-align:center}
+form{display:grid;gap:22px;font:18px/1.5 var(--sans)}
+label,.q{display:grid;gap:4px;font:400 13px/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+input,textarea{font:22px var(--serif);padding:8px 0;border:0;border-bottom:1px solid var(--rule);border-radius:0;background:transparent;color:var(--ink);width:100%;letter-spacing:0;text-transform:none}
+input::placeholder,textarea::placeholder{color:#3b2a1f66}
+input:focus,textarea:focus{outline:none;border-bottom-color:var(--wine)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.chips label{display:block}
+.chips input{position:absolute;opacity:0;width:1px}
+.chips span{display:inline-block;padding:11px 20px;border-radius:999px;border:1px solid var(--rule);cursor:pointer;transition:.25s;font:18px var(--serif);letter-spacing:0;text-transform:none;color:var(--ink)}
+.chips input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips input:focus-visible+span{outline:1px solid var(--wine);outline-offset:3px}
+#traeQue{display:none}
+button{font:400 14px var(--sans);letter-spacing:.26em;text-transform:uppercase;background:var(--wine);color:#f4efe6;border:0;border-radius:999px;padding:18px;cursor:pointer;min-height:56px;transition:.3s;margin-top:8px}
+button:hover{background:#4a0d0d}button:disabled{opacity:.6}
+button:focus-visible{outline:1px solid var(--wine);outline-offset:3px}
+#err{color:var(--wine);font-size:16px}
+.ok{display:none;padding:30px 0}
+.ok .scr{font-size:clamp(64px,15vw,96px);display:block}
+.ok p{font-size:clamp(26px,5vw,36px);margin-top:6px}
+
+/* Dónde */
+.where h2{font-size:clamp(40px,9vw,72px)}
+.where .lbl{margin-top:18px}
+.addr{font-style:italic;color:var(--soft)}
+.map{max-width:820px;margin:clamp(22px,5vw,40px) auto clamp(18px,4vw,28px);aspect-ratio:16/10;border-radius:20px;max-height:440px;width:100%;overflow:hidden;box-shadow:0 0 0 1px var(--rule)}
+.map .ill{width:100%;height:100%;display:block}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.7) sepia(.2)}
+.go{display:flex;gap:10px;justify-content:center;max-width:520px;margin:auto}
+.go a{color:var(--ink);text-decoration:none;border:1px solid var(--rule);padding:15px 10px;border-radius:999px;transition:.3s;flex:1;font:400 12px var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.go a:hover,.go a:focus-visible{border-color:var(--ink);outline:none}
+.guard{margin-top:16px;font-style:italic;color:var(--soft)}
+
+footer{text-align:center;padding:10px 20px 110px}
+footer .scr{font-size:clamp(44px,10vw,64px);display:block;margin-bottom:14px}
+footer .credit{display:block;margin-top:clamp(40px,8vw,60px);font:400 11px/1.5 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--soft);text-decoration:none}
+
+/* Música de fondo */
+#snd{position:fixed;top:14px;right:14px;z-index:16;width:44px;height:44px;min-height:0;padding:0;border-radius:50%;background:#f7f4eecc;border:1px solid var(--rule);display:grid;place-items:center;backdrop-filter:none;margin:0}
+#snd[hidden]{display:none}
+#snd .eq{display:flex;gap:3px;align-items:flex-end;height:14px}
+#snd i{width:2px;height:100%;background:var(--wine);transform-origin:bottom;animation:eq .9s ease-in-out infinite alternate}
+#snd i:nth-child(2){animation-delay:.3s}#snd i:nth-child(3){animation-delay:.6s}
+#snd.off i{animation:none;transform:scaleY(.25)}
+@keyframes eq{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+
+/* Avisos */
+#toast{position:fixed;left:50%;bottom:16px;z-index:15;transform:translate(-50%,170%);width:min(92vw,440px);background:#f4efe6;color:var(--ink);border-radius:999px;padding:10px 22px 10px 10px;display:flex;gap:12px;align-items:center;box-shadow:0 0 0 1px var(--rule),0 12px 34px #3b2a1f26;transition:transform .7s cubic-bezier(.2,.8,.2,1);font:16px/1.35 var(--sans)}
+#toast.show{transform:translate(-50%,0)}
+#toast .dot{flex:none;width:40px;height:40px;border-radius:50%;background:var(--wine);color:#f4efe6;display:grid;place-items:center;font:500 13px/1 var(--sans);letter-spacing:.06em;padding:0}
+#toast b{color:var(--wine);font-weight:500}
+</style></head><body class="locked">
+
+<div id="intro" role="button" tabindex="0" aria-label="Entrar a la invitación">
+<img src="img/portada-cielo.jpg" alt="">
+<div class="dove" role="img" aria-label="Estampilla dibujada de una paloma con una ramita, volando sobre un cielo pintado"><div class="flap"><img src="img/paloma.png" alt=""></div></div>
+<div class="top corners lbl"><span>Noche Buena</span><span>24 · 12</span></div>
+<div class="txt"><p class="scr">Celebremos juntos</p><p class="tap lbl">Deslizá para entrar</p><span class="arrow" aria-hidden="true"></span></div>
+</div>
+
+<section class="hero">
+<div class="corners lbl"><span>Noche Buena</span><span>Diciembre 2026</span></div>
+<div class="mid">
+<h1 class="caps rev">The best present</h1>
+<p class="lbl paren rev">is to be present</p>
+<p class="scr ed rev d2"><span class="under">Navidad en familia</span></p>
+<div class="ph rev d3"><img class="film" src="img/arbol.jpg" alt="Árbol de Navidad con luces"><div class="luke"><img src="img/tarjeta.jpg" alt="Tarjeta: A Savior has been born to you. Luke 2:11"></div></div>
+<div class="quick rev d3"><a class="main" href="#confirmar">Confirmar</a><a href="#llegar">Cómo llegar</a></div>
+</div>
+</section>
+
+<section class="date">
+<img class="film" src="img/palomas.jpg" alt="Tres palomas blancas en vuelo sobre un fondo oscuro" loading="lazy">
+<div class="in">
+<div class="big"><span class="scr" aria-hidden="true">save the date</span><p class="caps">24.12</p></div>
+<p class="line when"><span>Jueves</span><i></i><span>21:30 h</span></p>
+<div class="hosts-in"><p class="scr">Anton &amp; Meri</p><p class="t">te esperan para celebrar la Noche Buena.</p></div>
+</div>
+</section>
+
+<section class="mesa">
+<div class="wrap">
+<div class="corners"><span class="caps">La mesa</span><span class="caps">24 · 12</span></div>
+<div class="grid">
+<div class="round"><img class="film" src="img/mesa.jpg" alt="Mesa puesta con mantel blanco, camino de ramas verdes, cerezas, aceitunas y cintas color crema" loading="lazy"></div>
+<div class="box"><dl>
+<dt>Pernil</dt><dd>Patas de pernil con figacitas para armarse los sandwichitos.</dd>
+<dt>Base de bebidas</dt><dd>Para arrancar la noche y brindar.</dd>
+<dt>Tu toque</dt><dd>¿Una receta de familia, algo típico o una bebida que te guste? Traelo y compartilo.</dd>
+<dt>00:00</dt><dd>Brindis, pan dulce y abrazos.</dd>
+</dl></div>
+</div>
+</div>
+</section>
+
+<section class="form" id="confirmar">
+<h2 class="caps">Confirmá<br>tu lugar</h2><p class="scr">en la mesa</p>
+<div class="wrap">
+<form id="f">
+<label for="nombre">¿Quién sos?<input id="nombre" name="nombre" required placeholder="Nombre y apellido" autocomplete="name"></label>
+<label for="cantidad">¿Cuántos vienen, contándote?<input id="cantidad" name="cantidad" type="number" min="1" max="20" required inputmode="numeric" placeholder="Ej: 4"></label>
+<div class="q">¿Querés traer algo?
+<div class="chips">
+<label><input type="radio" id="trae-no" name="trae" value="No, solo voy a disfrutar" checked><span>Solo voy a disfrutar</span></label>
+<label><input type="radio" id="trae-si" name="trae" value="Sí"><span>Sí, quiero traer algo</span></label>
+</div></div>
+<label id="traeQue" for="detalle">¿Qué traés?<textarea id="detalle" name="detalle" rows="2" placeholder="El vitel toné de la abuela, un tiramisú, un vino…"></textarea></label>
+<label for="cancion">¿Con qué canción musicalizás la noche?<input id="cancion" name="cancion" placeholder="Ej: Jingle Bells"></label>
+<label for="mensaje">¿Algo más? · opcional<input id="mensaje" name="mensaje" placeholder="Un mensaje para la familia…"></label>
+<button id="b" type="submit">Confirmo</button>
+<p id="err" role="alert"></p>
+</form>
+<div class="ok" id="ok"><span class="scr">¡Nos vemos!</span><p class="caps">el 24 a las 21:30</p></div>
+</div>
+</section>
+
+<section class="where" id="llegar">
+<h2 class="caps">Cómo llegar</h2>
+<p class="lbl">Barrio La Laguna · Lote 117</p>
+<p class="addr">Av. de los Bosques 2100, Rincón de Milberg</p>
+<div class="map" id="map" data-src="https://www.google.com/maps?q=Barrio+La+Laguna,+Av.+de+los+Bosques+2100,+B1648+Rinc%C3%B3n+de+Milberg,+Buenos+Aires&output=embed"><svg viewBox="0 0 400 250" class="ill" role="img" aria-label="Mapa ilustrado: Barrio La Laguna, Av. de los Bosques 2100">
+<rect width="400" height="250" fill="#ece7df"/>
+<path d="M0 180 C90 160 160 210 400 170" stroke="#f1ece4" stroke-width="16" fill="none"/>
+<path d="M120 0 C140 80 110 160 150 250" stroke="#f1ece4" stroke-width="10" fill="none"/>
+<ellipse cx="275" cy="90" rx="66" ry="36" fill="#c9cbc2"/>
+<text x="275" y="94" text-anchor="middle" font-family="Jost,sans-serif" font-size="9" letter-spacing="2.5" fill="#3b2a1f">LA LAGUNA</text>
+<text x="40" y="200" font-family="Jost,sans-serif" font-size="8" letter-spacing="2" fill="#3b2a1f">AV. DE LOS BOSQUES</text>
+<g transform="translate(210 130)"><path d="M0 0 C-16-20-16-40 0-45 C16-40 16-20 0 0Z" fill="#611212"/><circle cy="-30" r="6" fill="#f1ece4"/></g>
+<text x="210" y="152" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="15" fill="#3b2a1f">LOTE 117</text>
+</svg></div>
+<div class="go">
+<a href="https://www.google.com/maps/search/?api=1&query=Barrio+La+Laguna,+Av.+de+los+Bosques+2100,+B1648+Rinc%C3%B3n+de+Milberg,+Buenos+Aires" target="_blank" rel="noopener">Abrir en Google Maps</a>
+<a href="https://waze.com/ul?q=Av.%20de%20los%20Bosques%202100%2C%20Rinc%C3%B3n%20de%20Milberg&navigate=yes" target="_blank" rel="noopener">Ir con Waze</a>
+</div>
+<p class="guard">En la guardia decí: lote 117.</p>
+</section>
+
+
+<section class="gracias">
+<p class="scr">Gracias</p>
+<p class="t">por compartir esta noche con nosotros.</p>
+<blockquote><p>«¡Mirad cuán bueno y cuán delicioso es habitar los hermanos juntos en armonía!»</p><cite class="lbl">Salmos 133:1</cite></blockquote>
+<div class="lamb"><img class="film" src="img/cordero.jpg" alt="Un corderito blanco mirando a cámara" loading="lazy"></div>
+</section>
+<footer><span class="scr">con amor,</span><span class="lbl">Anton &amp; Meri</span><a class="credit" href="https://hablamaryland.com" target="_blank" rel="noopener">Web design by Habla Maryland</a></footer>
+
+<audio id="bgm" src="musica/tema.mp3" loop preload="auto"></audio>
+<button id="snd" type="button" aria-label="Pausar la música" hidden><span class="eq"><i></i><i></i><i></i></span></button>
+
+<div id="toast" aria-live="polite"><span class="dot" id="td">A&amp;M</span><span id="tt"></span></div>
+
+<script>
+{
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxC4Tr5tL3UXcPGTtz55BWspsdkktGnfkEt-qW7LXbLRVIEK_bsDRxDr7LOTMkK-yoZjg/exec";
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const onSite=location.hostname.includes('hablamaryland')||location.hostname.endsWith('netlify.app')||location.protocol==='file:';
+
+/* entrar */
+const intro=document.getElementById('intro');
+const bgm=document.getElementById('bgm'),snd=document.getElementById('snd');
+const fade=(to,ms)=>{const from=bgm.volume,t0=performance.now();const st=n=>{const k=Math.min(1,(n-t0)/ms);bgm.volume=from+(to-from)*k;if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)};
+const retry=()=>{['pointerdown','touchend','keydown'].forEach(ev=>document.addEventListener(ev,()=>{if(bgm.paused&&!snd.classList.contains('off'))playMusic()},{once:true}))};
+const playMusic=()=>{bgm.volume=0;bgm.play().then(()=>{snd.hidden=false;snd.classList.remove('off');snd.setAttribute('aria-label','Pausar la música');fade(.55,2500)}).catch(retry)};
+snd.addEventListener('click',()=>{if(bgm.paused){playMusic()}else{bgm.pause();snd.classList.add('off');snd.setAttribute('aria-label','Poner la música')}});
+bgm.addEventListener('error',()=>{snd.hidden=true});
+const enter=()=>{if(intro.classList.contains('go'))return;intro.classList.add('go');playMusic();
+  setTimeout(()=>{document.body.classList.add('ready');document.body.classList.remove('locked')},700);
+  setTimeout(startFeed,4500)};
+intro.addEventListener('click',enter);
+/* entrar deslizando o con la rueda */
+let y0=null;intro.addEventListener('touchstart',e=>{y0=e.touches[0].clientY},{passive:true});
+intro.addEventListener('touchmove',e=>{if(y0!==null&&y0-e.touches[0].clientY>30)enter()},{passive:true});
+intro.addEventListener('touchend',()=>{if(intro.classList.contains('go'))playMusic();y0=null});
+intro.addEventListener('wheel',e=>{if(e.deltaY>0)enter()},{passive:true});
+intro.addEventListener('keydown',e=>{if(['Enter',' ','ArrowDown','PageDown'].includes(e.key)){e.preventDefault();enter()}});
+if(still){intro.style.display='none';document.body.classList.add('ready');document.body.classList.remove('locked')}
+
+/* mapa y playlist reales en tu dominio */
+if(onSite){
+  const mp=document.getElementById('map');mp.innerHTML='<iframe loading="lazy" title="Mapa" referrerpolicy="no-referrer-when-downgrade"></iframe>';mp.firstChild.src=mp.dataset.src;
+}
+
+/* avisos flotantes */
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let feed=[{host:true}];
+const line=p=>{if(p.host)return `Tus hosts <b>Anton y Meri</b> te esperan con pernil con figacitas y la base de bebidas, musicalizando con <b>Frank Sinatra</b>`;let t=`<b>${esc(p.nombre)}</b> ya confirmó`;if(p.trae)t+=`, trae ${esc(p.trae)}`;if(p.cancion)t+=` y musicaliza con <b>${esc(p.cancion)}</b>`;return t};
+const tEl=document.getElementById('toast'),tt=document.getElementById('tt'),td=document.getElementById('td');let ti=0;
+const ini=p=>p.host?'A&M':String(p.nombre||'').trim().split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0].toUpperCase()).join('')||'·';
+const cycle=()=>{if(!feed.length)return;const it=feed[ti%feed.length];td.textContent=ini(it);tt.innerHTML=line(it);ti++;tEl.classList.add('show');setTimeout(()=>tEl.classList.remove('show'),4800)};
+const load=async()=>{try{const r=await fetch(SCRIPT_URL);const d=await r.json();if(Array.isArray(d))feed=[feed[0],...d.map(x=>({nombre:x.nombre,trae:x.trae==='Sí'?x.detalle:'',cancion:x.cancion}))]}catch(_){}};
+function startFeed(){load();cycle();setInterval(cycle,6500);setInterval(load,60000)}
+
+/* formulario */
+const form=document.getElementById('f'),tq=document.getElementById('traeQue');
+form.addEventListener('change',()=>{tq.style.display=form.trae.value==='Sí'?'grid':'none'});
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const b=document.getElementById('b'),err=document.getElementById('err');
+  b.disabled=true;b.textContent='Enviando…';err.textContent='';
+  try{
+    await fetch(SCRIPT_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(new FormData(form))});
+    form.style.display='none';document.getElementById('ok').style.display='block';
+    feed.push({nombre:form.nombre.value,trae:form.trae.value==='Sí'?form.detalle.value:'',cancion:form.cancion.value});ti=feed.length-1;cycle();
+  }catch(_){err.textContent='No se pudo enviar. Probá de nuevo en un ratito.';b.disabled=false;b.textContent='Confirmo'}
+});
+}
+</script>
+</body></html>
